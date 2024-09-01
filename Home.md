@@ -11,5 +11,5 @@
 
 ## 本体の仕組み
 
-- [なでしこ3の内部構造について](https://github.com/kujirahand/nadesiko3/tree/master/core/doc)
+- [なでしこ3の内部構造について](内部構造)
 - [関数の登録に関して](内部構造/関数の登録に関して)
